@@ -98,7 +98,7 @@ class KitaplarViewModel {
   void _bolumlerSayfasiniAc(BuildContext context, int index) {
     MaterialPageRoute sayfaYolu = MaterialPageRoute(
       builder: (context) {
-        return BolumlerSayfasi(_kitaplar[index]);
+        return BolumlerSayfasi();
       },
     );
     Navigator.push(context, sayfaYolu);

@@ -263,7 +263,11 @@ Not : and ve or kelimelerini kullanarak  listeleri filtreleyebiliriz  ve 2 ve da
    her birinin içinde kendi  class KitaplarViewModel{}, ..........ViewModel{}  clasını oluşturuyoruz. 
    124=> kitaplar_sayfasi girip görsel arayüzü ilgilendirmeyen KitapEkle ,KitapSil...........pencereAc gibi fonksiyonları KESİP KitaplarViewModel sayfasında yapıştırıyoruz. importları yapıyoruz.
    125=> kitaplar_sayfasi değişkenleri de kesip yapıştırıyoruz.değişkenler  List<Kitap> _kitaplar , ScrollController _scrollController,int _secilenKategori  v.b hepsini kesioyoruz
-       setStateleri yorum satırı haline getiriyoruz.
+       setStateleri yorum satırı haline getiriyoruz.  
+   126=> bolumler_sayfasi ve bolum_detay_sayfasi için de yukarıdaki işlemleri yapıyoruz.( bolumler_viewdeki final Kitap _kitap; i consaktır ile alıyorduk burdaki consaktırı silip  kitap nesnesini bu sayfaya(bolumler_view_model) kurucu metot ile kitap nesnesini istiyoruz.  )(bolum_detay_sayfasi ndaki final Bolum _bolum  alıp bolum_detay_viewmodel yapıştırıp consaktırında istiyoruz. )
+   127=>kitaplar_sayfasi nı statefulWidget yapmıştık fakat artık burada setState kullanmayacağız ve initState de kullanmayacağız bu yüzden StatlesWidget e çeviriyoruz.
+  
+   
   
 
 

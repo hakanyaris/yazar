@@ -3,11 +3,8 @@ import 'package:yazar/model/bolum.dart';
 import 'package:yazar/yerel_veri_tabani.dart';
 
 class BolumDetaySayfasi extends StatelessWidget {
-  final Bolum _bolum;
-  YerelVeriTabani _yerelVeriTabani = YerelVeriTabani();
-
   TextEditingController _icerikController = TextEditingController();
-  BolumDetaySayfasi(this._bolum, {super.key});
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(appBar: _buildAppBar(), body: _buildBody());
@@ -32,10 +29,5 @@ class BolumDetaySayfasi extends StatelessWidget {
         ),
       ),
     );
-  }
-
-  void _icerigiKaydet() async {
-    _bolum.icerik = _icerikController.text;
-    await _yerelVeriTabani.updateBolum(_bolum);
   }
 }
